@@ -1,0 +1,33 @@
+{
+  "module_name": "sample_module",
+  "tests": [
+    {
+      "name": "Температура 0 C -> 32 F",
+      "function": "celsius_to_fahrenheit_rounded",
+      "args": [0],
+      "kwargs": {},
+      "expected": 32
+    },
+    {
+      "name": "Температура 25 C -> 77 F",
+      "function": "celsius_to_fahrenheit_rounded",
+      "args": [25],
+      "kwargs": {},
+      "expected": 77
+    },
+    {
+      "name": "Намеренно неверный тест сложения",
+      "function": "add_numbers",
+      "args": [2, 3],
+      "kwargs": {},
+      "expected": 99
+    },
+    {
+      "name": "Проверка чётного числа",
+      "function": "is_even",
+      "args": [10],
+      "kwargs": {},
+      "expected": true
+    }
+  ]
+}
